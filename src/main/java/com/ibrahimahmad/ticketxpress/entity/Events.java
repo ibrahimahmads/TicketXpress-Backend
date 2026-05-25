@@ -23,4 +23,5 @@ public class Events {
     private String eventName;
     private LocalDateTime eventDate;
     private String location;
+    private String bannerUrl;
 }
